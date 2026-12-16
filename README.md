@@ -416,3 +416,15 @@ Download the latest build from [Releases](https://github.com/usre13243296/BaiduP
 - **DeepSeek / DeepSeek Harness**：架构设计、协议分析、排障与文档整理过程中的 AI 协作。
 
 [![powered by dsh](https://img.shields.io/badge/powered_by-dsh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white)](https://github.com/deepseek-ai/deepseek-harness)
+
+---
+
+## 作者
+
+**宇轩tech科技**（Bilibili / 抖音同名）
+
+- Bilibili：<https://space.bilibili.com/197907535>
+- 抖音：**宇轩tech科技**
+- QQ 交流群：**801154677**
+
+欢迎关注、Star、反馈 Issue / PR，或加群交流。
